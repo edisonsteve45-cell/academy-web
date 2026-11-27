@@ -4,8 +4,8 @@
 **AcademyWeb** es una aplicación web desarrollada para las Unidades Tecnológicas de Santander (UTS), dentro de la asignatura **Programación Web** (Proyecto Corte 3). La plataforma permite gestionar y visualizar cursos interactivos, suscribirse o desuscribirse a cursos, consultar el listado de suscripciones desde el perfil administrador, administrar usuarios según su rol (`admin` y usuario global/`user`), consultar una API REST pública y actualizar credenciales de acceso.
 
 ## Integrantes
-- **Integrante 1:** Edison Steve Diaz Gallo — 1095306302 estevediaz@uts.edu.co
-- **Integrante 2:** [Nombre y Apellido del compañero] — [Código / Correo institucional]
+- **Integrante 1:** Edison Steve Diaz Gallo — 1095306302  estevediaz@uts.edu.co
+- **Integrante 2:** Daniel Estiven Cuesta Naran -- 1005177008  jodecuesta@uts.edu.co
 - **Docente:** Carlos Adolfo Beltrán Castro
 - **Programa:** Tecnología en Desarrollo de Sistemas Informáticos — UTS
 
